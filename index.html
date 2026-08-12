@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>D.C. Harmony — Indie Games &amp; Original Scores</title>
+<meta name="description" content="D.C. Harmony is a solo indie developer and composer building the Shori universe across games, music, and fiction. Creator of Shori Conquest and Gallant Voyage." />
+
+<!-- Social sharing. Swap og:image for a 1200x630 banner once you have one. -->
+<meta property="og:title" content="D.C. Harmony — Indie Games &amp; Original Scores" />
+<meta property="og:description" content="Indie games. Original scores. One universe, 1,800 years deep." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="og-banner.png" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<!-- Icons. Add favicon.png (512x512) and apple-touch-icon.png (180x180) to the repo root. -->
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Eczar:wght@500;600;700;800&family=Pirata+One&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark" aria-hidden="true">D</span>
+      <span class="brand-text">
+        <span class="brand-name">D.C. Harmony</span>
+        <span class="brand-by">Deonte' Charles</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav">
+      <a href="#games">Games</a>
+      <a href="#music">Music</a>
+      <a href="#devlog">Devlog</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Solo developer · Composer · Worldbuilder</p>
+        <h1>Deonte'<br />Charles</h1>
+        <p class="lede">
+          My name is Deonte' Charles, an indie game developer and music composer. 
+          I recently earned my bachelors in Computer Science and Music Technology at the University of Alabama at Birmingham. 
+          I have experience in game development and music composition, listed below are my works!
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#games">My Game Projects</a>
+          <a class="btn btn-ghost" href="#music">My Music Scores</a>
+        </div>
+      </div>
+
+      <!--
+        Signature element: the Shori Seal.
+
+        TO USE ARTWORK INSTEAD — delete this entire <div class="hero-art"> block and
+        paste in the one below. Drop a 900x900 transparent PNG at images/hero.png.
+
+        <div class="hero-art">
+          <img src="images/hero.png" alt="Helix, Wasi, and Egge' — the three heroes of Shori Conquest" class="hero-img" />
+        </div>
+      -->
+      <div class="hero-art" aria-hidden="true">
+        <div class="seal">
+          <svg viewBox="0 0 400 400" class="seal-svg">
+            <defs>
+              <radialGradient id="core" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#6fd4bb" stop-opacity="0.55" />
+                <stop offset="55%" stop-color="#3fa48f" stop-opacity="0.18" />
+                <stop offset="100%" stop-color="#3fa48f" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <circle class="seal-core" cx="200" cy="200" r="150" fill="url(#core)" />
+
+            <!-- outer engraved ring, counter-rotating -->
+            <g class="ring ring-outer">
+              <circle cx="200" cy="200" r="176" />
+              <circle cx="200" cy="200" r="168" stroke-dasharray="2 10" />
+              <g class="ticks">
+                <line x1="200" y1="20" x2="200" y2="38" />
+                <line x1="200" y1="362" x2="200" y2="380" />
+                <line x1="20" y1="200" x2="38" y2="200" />
+                <line x1="362" y1="200" x2="380" y2="200" />
+              </g>
+            </g>
+
+            <!-- middle ring -->
+            <g class="ring ring-mid">
+              <circle cx="200" cy="200" r="132" stroke-dasharray="46 14" />
+            </g>
+
+            <!-- inner triad: three heroes -->
+            <g class="ring ring-inner">
+              <polygon points="200,96 290,252 110,252" />
+              <circle cx="200" cy="96" r="13" class="node" />
+              <circle cx="290" cy="252" r="13" class="node" />
+              <circle cx="110" cy="252" r="13" class="node" />
+            </g>
+
+            <circle class="seal-pip" cx="200" cy="200" r="7" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GAMES ===================== -->
+  <section id="games" class="section">
+    <div class="section-head">
+      <span class="section-num">I</span>
+      <h2>Games</h2>
+      <span class="section-rule"></span>
+    </div>
+
+    <div class="games-grid">
+
+      <article class="game-card game-card-featured" data-accent="patina">
+        <div class="game-card-tag">In development</div>
+        <h3>Shori Conquest: ~Remake~</h3>
+        <p class="game-meta">Dungeon crawler · Action RPG · Real-time combat</p>
+        <p class="game-blurb">
+          Shori Conquest is a real-time indie action RPG where timing, stamina, and 
+          elemental power decide every fight — built by a solo developer over years 
+          of passion for the genre.
+        </p>
+        <ul class="game-features">
+          <li>45+ Challenging levels across 10 Maps!</li>
+          <li>An all new RPS that takes the original real-time combat of the original game and amplifies it!!</li>
+          <li>Purdrag has unleashed the 7 Beasts upon Emag, you must choose your hero and save the land.</li>
+          <li>Choose between an Egg "Yes an Egg!", a swordsman or an old wizard. yeah... Choose Wisely!!</li>
+        </ul>
+        <div class="game-links">
+          <!--
+            SCR STEAM PAGE — once the store page is live, paste its URL into the href
+            and delete class="is-pending" plus the target/rel attrs stay as they are.
+            Change the text back to "Wishlist on Steam →".
+          -->
+          <a href="#" class="game-link is-pending">Steam page coming soon</a>
+        </div>
+      </article>
+
+      <article class="game-card" data-accent="bronze">
+        <div class="game-card-tag">Released · January 2023</div>
+        <h3>Shori Conquest: Purdrag's Demise</h3>
+        <p class="game-meta">Dungeon crawler · Action RPG · The original</p>
+        <p class="game-blurb">
+          Shori, is a retro style dungeon crawler, that requires the player to strategize
+           as they solve ten unique dungeons, and battle monsters with a new unique battle system. 
+           The player must choose between three heroes, an egg creature, a wizard, or a swordsman, 
+           to embark on a quest to save the land of Emag, from the seven awakened beasts, 
+           and the evil wizard Purdrag, that terrorizes the land. Are you up to the challenge?
+        </p>
+        <div class="game-links">
+          <a href="https://store.steampowered.com/app/2000560/Shori_Conquest/" class="game-link" target="_blank" rel="noopener">View on Steam →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===================== MUSIC ===================== -->
+  <section id="music" class="section section-alt">
+    <div class="section-head">
+      <span class="section-num">II</span>
+      <h2>Music</h2>
+      <span class="section-rule"></span>
+    </div>
+
+    <p class="section-lede">
+      Original scores written for the worlds I build — and for other people's, on commission.
+    </p>
+
+    <div class="music-grid">
+      <div class="music-embed">
+        <div class="embed-wrap">
+          <iframe
+            src="https://www.youtube.com/embed/videoseries?list=PLpeYbwNl5EBro8n4MzZ0b4y4PJYRqfCX1"
+            title="D.C. Harmony — selected works"
+            loading="lazy"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen></iframe>
+        </div>
+        <p class="embed-caption">Selected works</p>
+      </div>
+
+      <div class="music-side">
+        <h3 class="music-side-h">Commissions</h3>
+        <div class="tier">
+          <div class="tier-name">Cue</div>
+          <div class="tier-desc">30–60 seconds · a single scene or loop</div>
+        </div>
+        <div class="tier">
+          <div class="tier-name">Track</div>
+          <div class="tier-desc">2–4 minutes · battle theme, area music</div>
+        </div>
+        <div class="tier">
+          <div class="tier-name">Suite</div>
+          <div class="tier-desc">Full project · multi-track score</div>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="#contact">Request a quote</a>
+      </div>
+    </div>
+
+    <div class="yt-channels">
+      <div class="yt-channel">
+        <h4>D.C. Harmony</h4>
+        <p>My main channel where I show of music, tutorials, gameplay videos, and more! Subscribe and join the Family!!</p>
+        <a class="game-link" href="https://www.youtube.com/@d.charmony6698" target="_blank" rel="noopener">Subscribe →</a>
+      </div>
+      <!--
+        ISIA KNIGHTS CHANNEL — paste the URL into the href below to enable this card.
+        Until then it shows as a muted "Coming soon" tile. If you'd rather not mention
+        the second channel at all yet, delete this whole <div> and change
+        .yt-channels to a single column in style.css.
+      -->
+      <div class="yt-channel is-pending">
+        <h4>Isia Knights</h4>
+        <p>Trailers, release notes, and collaborative dev work with Trisoul.</p>
+        <a class="game-link" href="#">Coming soon</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DEVLOG ===================== -->
+  <section id="devlog" class="section">
+    <div class="section-head">
+      <span class="section-num">III</span>
+      <h2>Devlog</h2>
+      <span class="section-rule"></span>
+    </div>
+
+    <p class="section-lede">Notes from the workshop — combat systems, lore drops, sprint reports.</p>
+
+    <!--
+      The two entries below are marked with class="is-draft", which shows a small
+      "Soon" pill and stops the link from going anywhere. Once you've written a post:
+      1. Duplicate posts/shori-rps-combat.html and rename it
+      2. Point the href at the new file
+      3. Delete is-draft from the <li>
+    -->
+    <ul class="devlog-list">
+      <li class="devlog-item">
+        <span class="devlog-date">May 2026</span>
+        <a href="posts/shori-rps-combat.html" class="devlog-link">
+          <h3>Designing real-time rock-paper-scissors combat</h3>
+          <p>How Basic, Special, and Critical resolve against each other, why shields cost stamina, and what broke in playtesting.</p>
+        </a>
+      </li>
+      <li class="devlog-item is-draft">
+        <span class="devlog-date">Apr 2026</span>
+        <a href="posts/victory-power-system.html" class="devlog-link">
+          <h3>The Victory Power system explained</h3>
+          <p>Rating every character, force, and event on one scale from VP 1 to VP 150 — and why it isn't a power level.</p>
+        </a>
+      </li>
+      <li class="devlog-item is-draft">
+        <span class="devlog-date">Mar 2026</span>
+        <a href="posts/emag-timeline.html" class="devlog-link">
+          <h3>Eighteen hundred years of lore on one timeline</h3>
+          <p>From Jera the First Wizard in 1256 BC to the main story in 418 AD — building a shared universe across two game series.</p>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="section section-alt">
+    <div class="section-head">
+      <span class="section-num">IV</span>
+      <h2>About</h2>
+      <span class="section-rule"></span>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          My name is Deonte' Charles, an indie game developer and music composer. I am also a content creator, a musician, trying to come up in the world.
+          I recently earned my bachelors in Computer Science and Music Technology at the University of Alabama at Birmingham. 
+          I have experience in game development and music composition, listed below are my works!
+        </p>
+        <p>
+          I've been building the Shori universe since 2023: two playable games, a novel in
+          progress, and an original orchestral score for all of it. Day to day I work in
+          GameMaker Studio, JavaScript, Python, and FL Studio — and I write every note myself.
+        </p>
+      </div>
+      <div class="about-stats">
+        <div class="stat"><div class="stat-num">1</div><div class="stat-label">Game on Steam</div></div>
+        <div class="stat"><div class="stat-num">3</div><div class="stat-label">Active projects</div></div>
+        <div class="stat"><div class="stat-num">1.8K</div><div class="stat-label">Years of lore</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="section contact-section">
+    <div class="section-head">
+      <span class="section-num">V</span>
+      <h2>Contact</h2>
+      <span class="section-rule"></span>
+    </div>
+
+    <p class="section-lede contact-lede">
+      Press, music commissions, collaborations — or just a hello.
+    </p>
+
+    <div class="contact-grid">
+      <a href="mailto:dcharmony06@outlook.com" class="contact-card">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">dcharmony06@outlook.com</span>
+      </a>
+      <a href="https://www.youtube.com/@d.charmony6698" class="contact-card" target="_blank" rel="noopener">
+        <span class="contact-label">YouTube</span>
+        <span class="contact-value">@d.charmony6698</span>
+      </a>
+      <a href="https://store.steampowered.com/app/2000560/Shori_Conquest/" class="contact-card" target="_blank" rel="noopener">
+        <span class="contact-label">Steam</span>
+        <span class="contact-value">Shori Conquest</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>© 2026 D.C. Harmony</p>
+  <p class="footer-quote">Music isn't bad or good, music is what you make of it!</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
